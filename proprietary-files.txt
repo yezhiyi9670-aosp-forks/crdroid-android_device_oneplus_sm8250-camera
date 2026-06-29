@@ -1,0 +1,12 @@
+## All Camera & Gallery app and their dependency files are extracted from
+## from OnePlus 9R (LE2101_11_C.21(EX01), an OxygenOS 12 build)
+
+# Apps
+my_product/priv-app/OnePlusCamera/OnePlusCamera.apk:product/priv-app/OnePlusCamera/OnePlusCamera.apk;PRESIGNED;SKIPAPKCHECKS
+  # This file violates the rule that priv-app should not contain compressed dex.
+  # Note: The separate libsnpe_dsp_v66_domains_v2_skel.so file is unecessary since it is also bundled within OnePlusCamera.apk.
+  #       Checksums are identical.
+my_bigball/priv-app/OnePlusGallery/OnePlusGallery.apk:product/priv-app/OnePlusGallery/OnePlusGallery.apk;PRESIGNED
+
+# Permissions
+my_product/priv-app/etc/permissions/com.oneplus.camera.xml:product/etc/permissions/privapp-permissions-com.oneplus.camera.xml

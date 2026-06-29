@@ -1,0 +1,7 @@
+<!--
+    Taken from OnePlus 9R (LE2101_11_C.21(EX01), an OxygenOS 12 build):
+    - system/system/etc/sysconfig/hiddenapi-package-whitelist.xml
+-->
+<config>
+    <hidden-api-whitelisted-app package="com.oneplus.camera" />
+</config>

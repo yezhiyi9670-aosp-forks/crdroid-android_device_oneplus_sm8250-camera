@@ -1,0 +1,10 @@
+<!--
+    Taken from OnePlus 9R (LE2101_11_C.21(EX01), an OxygenOS 12 build):
+    - system_ext/etc/permissions/privapp-permissions-oneplus-ext.xml
+-->
+<permissions>
+    <privapp-permissions package="com.oneplus.camera">
+        <permission name="android.permission.PACKAGE_USAGE_STATS"/>
+        <permission name="android.permission.SYSTEM_CAMERA"/>
+    </privapp-permissions>
+</permissions>
